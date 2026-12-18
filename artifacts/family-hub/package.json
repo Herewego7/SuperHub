@@ -4,9 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite --config vite.config.ts --host 0.0.0.0",
+    "dev": "vite --config vite.config.ts",
+    "dev:lan": "vite --host",
     "build": "vite build --config vite.config.ts && node scripts/postbuild-web.mjs",
-    "serve": "vite preview --config vite.config.ts --host 0.0.0.0",
+    "serve": "vite preview --config vite.config.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "build:mobile": "BASE_PATH=/ PORT=5173 vite build --config vite.config.ts",
     "cap:add:ios": "cap add ios",
