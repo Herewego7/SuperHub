@@ -66,13 +66,11 @@ export default defineConfig({
   server: {
     port,
     strictPort: true,
-    allowedHosts: true,
     fs: {
       strict: false,
     },
   },
   preview: {
     port,
-    allowedHosts: true,
   },
 });
